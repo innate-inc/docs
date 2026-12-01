@@ -344,6 +344,66 @@
     {
       "source": "/hackathon/robohacks",
       "destination": "/"
+    },
+    {
+      "source": "/main",
+      "destination": "/"
+    },
+    {
+      "source": "/main/robots/mars/control-via-app-and-leader-arm",
+      "destination": "/robots/mars/control-and-connectivity"
+    },
+    {
+      "source": "/main/welcome/mars-quick-start",
+      "destination": "/get-started/mars-quick-start"
+    },
+    {
+      "source": "/welcome/mars-quick-start",
+      "destination": "/get-started/mars-quick-start"
+    },
+    {
+      "source": "/main/welcome/mars-example-use-cases",
+      "destination": "/get-started/mars-example-use-cases"
+    },
+    {
+      "source": "/welcome/mars-example-use-cases",
+      "destination": "/get-started/mars-example-use-cases"
+    },
+    {
+      "source": "/main/software/inputs/definition",
+      "destination": "/software/inputs#write-an-input"
+    },
+    {
+      "source": "/main/software/inputs/example-microphone",
+      "destination": "/software/inputs#the-microphone"
+    },
+    {
+      "source": "/main/robots/mars/arm",
+      "destination": "/robots/mars"
+    },
+    {
+      "source": "/main/robots/mars/updating-mars",
+      "destination": "/robots/mars/updates-and-maintenance"
+    },
+    {
+      "source": "/main/software/overview",
+      "destination": "/software/your-first-agent"
+    },
+    {
+      "source": "/main/software/ros2-core",
+      "destination": "/software/ros2-core"
+    },
+    {
+      "source": "/main/software/skills",
+      "destination": "/software/skills"
+    },
+    {
+      "source": "/main/software/agents/agent-examples",
+      "destination": "/software/agents#write-a-good-prompt"
+    },
+    {
+      "source": "/main/software/basic/connecting-to-basic",
+      "destination": "/software/agent-loop"
     }
   ]
 }
